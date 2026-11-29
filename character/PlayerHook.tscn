@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://b78udxebyjoee"]
+
+[ext_resource type="Script" path="res://character/PlayerHook.gd" id="1_hook"]
+[ext_resource type="Texture2D" uid="uid://bnmq2yw8rap6s" path="res://2 Character animation/SteamMan_hook.png" id="2_hook"]
+[ext_resource type="Texture2D" uid="uid://cwxpdsicir154" path="res://2 Character animation/SteamMan_hook_front.png" id="3_front"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0"]
+atlas = ExtResource("2_hook")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h1"]
+atlas = ExtResource("2_hook")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h2"]
+atlas = ExtResource("2_hook")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h3"]
+atlas = ExtResource("2_hook")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h4"]
+atlas = ExtResource("2_hook")
+region = Rect2(192, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h5"]
+atlas = ExtResource("2_hook")
+region = Rect2(240, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hook"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h5")
+}],
+"loop": false,
+"name": &"Hook",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bait"]
+atlas = ExtResource("2_hook")
+region = Rect2(186, 40, 5, 8)
+
+[node name="PlayerHook" type="Node2D"]
+script = ExtResource("1_hook")
+
+[node name="Body" type="AnimatedSprite2D" parent="."]
+position = Vector2(5, -16)
+sprite_frames = SubResource("SpriteFrames_hook")
+animation = &"Hook"
+
+[node name="Front" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(5, -16)
+texture = ExtResource("3_front")
+hframes = 6
+
+[node name="Underwater" type="Node2D" parent="."]
+modulate = Color(0.8, 0.92, 1, 0.9)
+
+[node name="Line" type="Line2D" parent="Underwater"]
+points = PackedVector2Array(24.5, 8, 24.5, 52)
+width = 1.0
+default_color = Color(0.654902, 0.67451, 0.729412, 1)
+
+[node name="HookEnd" type="Node2D" parent="Underwater"]
+position = Vector2(24, 52)
+
+[node name="Bait" type="Sprite2D" parent="Underwater/HookEnd"]
+position = Vector2(-1, 0)
+texture = SubResource("AtlasTexture_bait")
+centered = false
+
+[node name="FishPivot" type="Node2D" parent="Underwater/HookEnd"]
+position = Vector2(46, 30)
+
+[node name="Fish" type="Sprite2D" parent="Underwater/HookEnd/FishPivot"]
+visible = false
+centered = false
+offset = Vector2(-12, -3)
+
+[node name="WaitTimer" type="Timer" parent="."]
+one_shot = true

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://cliqgeswtvaiv" path="res://4 Icons/Freshwater Fish/Walleye.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+move_style = 13
+swim_speed = 44.0
+min_depth = 0.2
+max_depth = 0.6
+wave_height = 8.0
+wave_speed = 3.0
+item_name = "Walleye"
+icon = ExtResource("2_icon")
+description = "Big glassy eyes. Swims long, steady laps at one depth."

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://7rfc18wihtr7"]
+
+[ext_resource type="Texture2D" uid="uid://blnvppklu8cj2" path="res://1 Fisherman/background 2/Ocean View Files/Layers/Noon/Back.png" id="1_nau6d"]
+
+[node name="Node2D" type="Node2D" unique_id=956214036]
+z_index = -10
+
+[node name="Back" type="Sprite2D" parent="." unique_id=1368232319]
+texture_filter = 1
+texture_repeat = 2
+texture = ExtResource("1_nau6d")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1152, 240)
+
+[node name="Fill" type="ColorRect" parent="." unique_id=1298475106]
+offset_top = 240.0
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0.8392157, 0.4862745, 0.19215687, 1)

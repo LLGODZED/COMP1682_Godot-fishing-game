@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://iwkg143mopb6"]
+
+[ext_resource type="Script" uid="uid://cyy1d5y17m6ud" path="res://character/PlayerRow.gd" id="1_1y05g"]
+[ext_resource type="Texture2D" uid="uid://3kiupsvm2d3e" path="res://3 Objects/Boat.png" id="2_26ayy"]
+[ext_resource type="Texture2D" uid="uid://dii306ctear0s" path="res://2 Character animation/SteamMan_row.png" id="3_3j5km"]
+[ext_resource type="PackedScene" uid="uid://bth65kgmrs177" path="res://character/PlayerIdle.tscn" id="4_nlkj2"]
+[ext_resource type="PackedScene" uid="uid://b78udxebyjoee" path="res://character/PlayerHook.tscn" id="5_hbodl"]
+[ext_resource type="Texture2D" uid="uid://c0c526sodpqbt" path="res://2 Character animation/SteamMan_row_oar.png" id="6_elkvu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_boat"]
+size = Vector2(70, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c1mnq"]
+atlas = ExtResource("3_3j5km")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6txxy"]
+atlas = ExtResource("3_3j5km")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tudj2"]
+atlas = ExtResource("3_3j5km")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_viug2"]
+atlas = ExtResource("3_3j5km")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u0ya7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_26ayy")
+}],
+"loop": 1,
+"name": &"Boat",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c1mnq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6txxy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tudj2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_viug2")
+}],
+"loop": 1,
+"name": &"Row",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1631289005]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=749969877]
+position = Vector2(194, 74)
+motion_mode = 1
+script = ExtResource("1_1y05g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1613368731]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_boat")
+
+[node name="Visual" type="Node2D" parent="CharacterBody2D" unique_id=41159479]
+
+[node name="RowerClip" type="Control" parent="CharacterBody2D/Visual" unique_id=1808688467]
+visible = false
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -40.0
+offset_top = -60.0
+offset_right = 40.0
+offset_bottom = 5.0
+mouse_filter = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D/Visual/RowerClip" unique_id=656757985]
+position = Vector2(45, 51)
+sprite_frames = SubResource("SpriteFrames_u0ya7")
+animation = &"Row"
+
+[node name="PlayerIdle" parent="CharacterBody2D/Visual" unique_id=913591772 instance=ExtResource("4_nlkj2")]
+
+[node name="PlayerHook" parent="CharacterBody2D/Visual" unique_id=770462959 instance=ExtResource("5_hbodl")]
+visible = false
+
+[node name="Boat" type="Sprite2D" parent="CharacterBody2D/Visual" unique_id=2054883699]
+texture = ExtResource("2_26ayy")
+
+[node name="OarFront" type="Control" parent="CharacterBody2D/Visual" unique_id=1252407976]
+visible = false
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -40.0
+offset_top = -3.0
+offset_right = 40.0
+offset_bottom = 20.0
+mouse_filter = 2
+
+[node name="Oar" type="Sprite2D" parent="CharacterBody2D/Visual/OarFront" unique_id=182667458]
+position = Vector2(45, -6)
+texture = ExtResource("6_elkvu")
+hframes = 4

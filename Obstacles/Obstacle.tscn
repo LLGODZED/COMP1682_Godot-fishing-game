@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Obstacles/obstacle.gd" id="1_obstacle"]
+[ext_resource type="Texture2D" uid="uid://ckeb305si54tg" path="res://3 Objects/Obstacles/boot.png" id="2_boot"]
+
+[node name="Obstacle" type="Node2D"]
+modulate = Color(0.8, 0.92, 1, 0.9)
+texture_filter = 1
+scale = Vector2(2, 2)
+script = ExtResource("1_obstacle")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_boot")

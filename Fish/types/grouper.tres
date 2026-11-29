@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Saltwater Fish/Grouper.png" id="1_cvie7"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_epd81"]
+
+[resource]
+script = ExtResource("2_epd81")
+spawn_rate = 0.3
+move_style = 18
+swim_speed = 14.0
+min_depth = 0.85
+max_depth = 1.0
+item_name = "Grouper"
+icon = ExtResource("1_cvie7")
+description = "Big and heavy. Lurks near the bottom, then lunges."

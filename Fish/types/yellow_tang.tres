@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3 uid="uid://bshpok05hgx0r"]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://s66vkpkxpl8m" path="res://1 Fisherman/fish icon/sprites/yellow_tang.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+rare = true
+spawn_rate = 0.7
+move_style = 9
+swim_speed = 28.0
+max_depth = 0.45
+wave_height = 3.0
+wave_speed = 9.0
+item_name = "Yellow Tang"
+icon = ExtResource("2_icon")
+description = "A bright yellow fish that flutters about in quick little hops."

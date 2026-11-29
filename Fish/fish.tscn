@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://d7mkhb0mvk0d"]
+
+[ext_resource type="Script" uid="uid://ctb4h541xyiaw" path="res://Fish/Fishmove.gd" id="1_oldk7"]
+[ext_resource type="Resource" path="res://Fish/types/bluegill.tres" id="2_perch"]
+
+[node name="Fish" type="Node2D" unique_id=368559851]
+modulate = Color(0.8, 0.92, 1, 0.9)
+texture_filter = 1
+scale = Vector2(2, 2)
+script = ExtResource("1_oldk7")
+fish_data = ExtResource("2_perch")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=967441285]
+centered = false
+offset = Vector2(-12, -3)

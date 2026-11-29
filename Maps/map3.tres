@@ -1,0 +1,30 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Items/itemdata.gd" id="1_item"]
+[ext_resource type="Script" path="res://Maps/map_config.gd" id="2_config"]
+[ext_resource type="AudioStream" uid="uid://1qb7vgrevbib" path="res://Sounds/Music/folk_acoustic_music-fishing-145933.mp3" id="2_music"]
+[ext_resource type="Resource" path="res://Fish/types/minnow.tres" id="3_minnow"]
+[ext_resource type="Resource" path="res://Fish/types/bluegill.tres" id="4_bluegill"]
+[ext_resource type="Resource" path="res://Fish/types/angelfish.tres" id="5_angelfish"]
+[ext_resource type="Resource" path="res://Fish/types/chub.tres" id="6_chub"]
+[ext_resource type="Resource" path="res://Fish/types/mudskipper.tres" id="7_mudskipper"]
+[ext_resource type="Resource" path="res://Fish/types/smallmouth_bass.tres" id="8_smallmouth_bass"]
+[ext_resource type="Resource" path="res://Fish/types/tigerfish.tres" id="9_tigerfish"]
+[ext_resource type="Resource" path="res://Fish/types/tilapia.tres" id="10_tilapia"]
+[ext_resource type="Resource" path="res://Fish/types/walleye.tres" id="11_walleye"]
+[ext_resource type="Resource" path="res://Fish/types/eel.tres" id="12_eel"]
+[ext_resource type="Resource" path="res://Fish/types/catfish.tres" id="13_catfish"]
+[ext_resource type="Resource" path="res://Fish/types/koi.tres" id="14_koi"]
+[ext_resource type="Resource" path="res://Fish/types/rainbow_trout.tres" id="15_rainbow_trout"]
+[ext_resource type="Resource" path="res://Fish/types/largemouth_bass.tres" id="16_largemouth_bass"]
+[ext_resource type="Resource" path="res://Fish/types/sturgeon.tres" id="17_sturgeon"]
+
+[resource]
+script = ExtResource("2_config")
+map_id = "map3"
+display_name = "Map 3 - Noon"
+scene_path = "res://Maps/Map3.tscn"
+music = ExtResource("2_music")
+fish_types = Array[ExtResource("1_item")]([ExtResource("3_minnow"), ExtResource("4_bluegill"), ExtResource("5_angelfish"), ExtResource("6_chub"), ExtResource("7_mudskipper"), ExtResource("8_smallmouth_bass"), ExtResource("9_tigerfish"), ExtResource("10_tilapia"), ExtResource("11_walleye"), ExtResource("12_eel"), ExtResource("13_catfish"), ExtResource("14_koi"), ExtResource("15_rainbow_trout"), ExtResource("16_largemouth_bass"), ExtResource("17_sturgeon")])
+obstacle_count = 10
+time_limit = 600.0

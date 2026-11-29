@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://bm06ccfs0eubd" path="res://4 Icons/Saltwater Fish/Cod.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+move_style = 0
+swim_speed = 45.0
+min_depth = 0.3
+max_depth = 0.75
+wave_height = 8.0
+wave_speed = 3.0
+item_name = "Cod"
+icon = ExtResource("2_icon")
+description = "A big grey-green sea fish that cruises in long straight runs."

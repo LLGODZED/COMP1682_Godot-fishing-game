@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Freshwater Fish/LargemouthBass.png" id="1_0kj2e"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_wpb81"]
+
+[resource]
+script = ExtResource("2_wpb81")
+rare = true
+spawn_rate = 0.3
+move_style = 23
+swim_speed = 28.0
+min_depth = 0.45
+max_depth = 0.8
+item_name = "Largemouth Bass"
+icon = ExtResource("1_0kj2e")
+description = "Jumps up to snap food near the surface."

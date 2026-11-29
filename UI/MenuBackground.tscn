@@ -1,0 +1,112 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://crkvqe8nm74yl" path="res://1 Fisherman/background 1/Mainmenubackground/under_the_sea/320x180/default/layers/00_sky.png" id="1_sky"]
+[ext_resource type="Texture2D" uid="uid://cddtg4uykrnvf" path="res://1 Fisherman/background 1/Mainmenubackground/under_the_sea/320x180/default/layers/01_light_rays.png" id="2_rays"]
+[ext_resource type="Texture2D" uid="uid://n5pwqhf4o4eo" path="res://1 Fisherman/background 1/Mainmenubackground/under_the_sea/320x180/default/layers/02_fish.png" id="3_fish_far"]
+[ext_resource type="Texture2D" uid="uid://b6fcsglxx02cb" path="res://1 Fisherman/background 1/Mainmenubackground/under_the_sea/320x180/default/layers/03_hills.png" id="4_hills"]
+[ext_resource type="Texture2D" uid="uid://dy4r16g5mrjrj" path="res://1 Fisherman/background 1/Mainmenubackground/under_the_sea/320x180/default/layers/04_kelp_and_coral.png" id="5_kelp_far"]
+[ext_resource type="Texture2D" uid="uid://3uns352wvxjr" path="res://1 Fisherman/background 1/Mainmenubackground/under_the_sea/320x180/default/layers/05_bubbles.png" id="6_bubbles"]
+[ext_resource type="Texture2D" uid="uid://mf35u2jvllu7" path="res://1 Fisherman/background 1/Mainmenubackground/under_the_sea/320x180/default/layers/06_fish.png" id="7_fish_near"]
+[ext_resource type="Texture2D" uid="uid://cgucckfsg8voi" path="res://1 Fisherman/background 1/Mainmenubackground/under_the_sea/320x180/default/layers/07_kelp_and_coral.png" id="8_kelp_near"]
+[ext_resource type="Texture2D" uid="uid://bca748q862dtk" path="res://1 Fisherman/background 1/Mainmenubackground/under_the_sea/320x180/default/layers/08_ground.png" id="9_ground"]
+
+[node name="MenuBackground" type="Node2D"]
+texture_filter = 1
+
+[node name="00_sky" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="00_sky"]
+position = Vector2(0, -72)
+scale = Vector2(4, 4)
+texture = ExtResource("1_sky")
+centered = false
+
+[node name="01_light_rays" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+autoscroll = Vector2(-4, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="01_light_rays"]
+position = Vector2(0, -72)
+scale = Vector2(4, 4)
+texture = ExtResource("2_rays")
+centered = false
+
+[node name="02_fish" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+autoscroll = Vector2(-4, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="02_fish"]
+position = Vector2(0, -72)
+scale = Vector2(4, 4)
+texture = ExtResource("3_fish_far")
+centered = false
+
+[node name="03_hills" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+autoscroll = Vector2(-4, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="03_hills"]
+position = Vector2(0, -72)
+scale = Vector2(4, 4)
+texture = ExtResource("4_hills")
+centered = false
+
+[node name="04_kelp_and_coral" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+autoscroll = Vector2(-8, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="04_kelp_and_coral"]
+position = Vector2(0, -72)
+scale = Vector2(4, 4)
+texture = ExtResource("5_kelp_far")
+centered = false
+
+[node name="05_bubbles" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+autoscroll = Vector2(-12, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="05_bubbles"]
+position = Vector2(0, -72)
+scale = Vector2(4, 4)
+texture = ExtResource("6_bubbles")
+centered = false
+
+[node name="06_fish" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+autoscroll = Vector2(-16, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="06_fish"]
+position = Vector2(0, -72)
+scale = Vector2(4, 4)
+texture = ExtResource("7_fish_near")
+centered = false
+
+[node name="07_kelp_and_coral" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+autoscroll = Vector2(-20, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="07_kelp_and_coral"]
+position = Vector2(0, -72)
+scale = Vector2(4, 4)
+texture = ExtResource("8_kelp_near")
+centered = false
+
+[node name="08_ground" type="Parallax2D" parent="."]
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+autoscroll = Vector2(-24, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="08_ground"]
+position = Vector2(0, -72)
+scale = Vector2(4, 4)
+texture = ExtResource("9_ground")
+centered = false

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://qbngva2ep4d4"]
+
+[ext_resource type="Texture2D" uid="uid://bcdn4buhb82jc" path="res://1 Fisherman/background 2/Ocean View Files/Layers/Night/Back.png" id="1_f706e"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_u0ya7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u0ya7"]
+animations = []
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1669621294]
+position = Vector2(1, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2048122776]
+position = Vector2(575, 168)
+shape = SubResource("CapsuleShape2D_u0ya7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1913156951]
+position = Vector2(612.375, 315)
+scale = Vector2(5.5690103, 5.9166665)
+sprite_frames = SubResource("SpriteFrames_u0ya7")
+animation = &""
+
+[node name="OrigBig" type="Sprite2D" parent="." unique_id=1429435462]
+position = Vector2(-1152, -639)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1703124904]
+visible = false
+
+[node name="Back6" type="Sprite2D" parent="." unique_id=576925042]
+position = Vector2(574, 325)
+scale = Vector2(3.4255953, 2.6916668)
+texture = ExtResource("1_f706e")

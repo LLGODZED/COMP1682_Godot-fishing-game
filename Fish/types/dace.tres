@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3 uid="uid://dxs8g6vi5s4b3"]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://b5wuv1n4opb0i" path="res://1 Fisherman/fish icon/sprites/dace.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+spawn_rate = 1.5
+move_style = 5
+swim_speed = 40.0
+min_depth = 0.05
+max_depth = 0.45
+item_name = "Dace"
+icon = ExtResource("2_icon")
+description = "A small, twitchy fish that zig-zags near the surface."

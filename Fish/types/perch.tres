@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3 uid="uid://ch7ci7hcmtc5e"]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://cru7t3gtlhxij" path="res://1 Fisherman/fish icon/sprites/perch.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+spawn_rate = 1.4
+move_style = 6
+swim_speed = 26.0
+min_depth = 0.3
+max_depth = 0.7
+item_name = "Perch"
+icon = ExtResource("2_icon")
+description = "Green with dark stripes. Patrols back and forth."

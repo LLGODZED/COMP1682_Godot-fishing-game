@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Freshwater Fish/RainbowTrout.png" id="1_ivb0y"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_aoqhn"]
+
+[resource]
+script = ExtResource("2_aoqhn")
+rare = true
+spawn_rate = 0.3
+move_style = 22
+swim_speed = 34.0
+min_depth = 0.2
+max_depth = 0.7
+item_name = "Rainbow Trout"
+icon = ExtResource("1_ivb0y")
+description = "Swims against the current in short bursts."

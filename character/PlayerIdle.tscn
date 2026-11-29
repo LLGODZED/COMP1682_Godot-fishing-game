@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bth65kgmrs177"]
+
+[ext_resource type="Script" path="res://character/PlayerIdle.gd" id="1_idle"]
+[ext_resource type="Texture2D" uid="uid://dwtg6vj7hl31" path="res://2 Character animation/SteamMan_fish.png" id="2_fish"]
+[ext_resource type="Texture2D" uid="uid://duk06gji4kfd5" path="res://2 Character animation/SteamMan_fish_front.png" id="3_front"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i0"]
+atlas = ExtResource("2_fish")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1"]
+atlas = ExtResource("2_fish")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i2"]
+atlas = ExtResource("2_fish")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3"]
+atlas = ExtResource("2_fish")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_idle"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i3")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[node name="PlayerIdle" type="Node2D"]
+script = ExtResource("1_idle")
+
+[node name="Body" type="AnimatedSprite2D" parent="."]
+position = Vector2(5, -16)
+sprite_frames = SubResource("SpriteFrames_idle")
+animation = &"Idle"
+
+[node name="Front" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(5, -16)
+texture = ExtResource("3_front")
+hframes = 4

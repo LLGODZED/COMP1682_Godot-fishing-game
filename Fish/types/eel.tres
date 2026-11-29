@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://b5mgpvixii0pr" path="res://4 Icons/Saltwater Fish/Eel.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+move_style = 2
+swim_speed = 40.0
+min_depth = 0.2
+max_depth = 0.55
+wave_height = 10.0
+wave_speed = 2.5
+item_name = "Eel"
+icon = ExtResource("2_icon")
+description = "Long and slippery. Swims in long waves. Eels live in rivers too."

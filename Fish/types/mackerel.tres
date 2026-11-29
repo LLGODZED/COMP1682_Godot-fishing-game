@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3 uid="uid://c2bpcyrs2t0vm"]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://c27epo6xjoxtx" path="res://1 Fisherman/fish icon/sprites/mackerel.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+spawn_rate = 1.2
+move_style = 2
+swim_speed = 50.0
+min_depth = 0.15
+max_depth = 0.5
+wave_height = 10.0
+wave_speed = 2.5
+item_name = "Mackerel"
+icon = ExtResource("2_icon")
+description = "Striped and speedy. Swims in long waves."

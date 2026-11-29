@@ -1,0 +1,21 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Exported game builds (make them again from the editor)
+/export/
+/builds/
+
+# Temporary files Godot can leave after a crash
+*.tmp
+
+# Operating system junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code's local settings on this computer
+.claude/settings.local.json
+
+# Claude Code's project notes: kept on this computer only, not in the repository (the owner asked)
+/CLAUDE.md

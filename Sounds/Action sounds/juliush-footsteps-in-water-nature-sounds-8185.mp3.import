@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dudeap8xh12x3"
+path="res://.godot/imported/juliush-footsteps-in-water-nature-sounds-8185.mp3-9dc51d24f1bccf51a9108ef768f7f034.mp3str"
+
+[deps]
+
+source_file="res://Sounds/Action sounds/juliush-footsteps-in-water-nature-sounds-8185.mp3"
+dest_files=["res://.godot/imported/juliush-footsteps-in-water-nature-sounds-8185.mp3-9dc51d24f1bccf51a9108ef768f7f034.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

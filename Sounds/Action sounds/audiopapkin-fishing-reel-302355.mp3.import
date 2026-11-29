@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cctye7djiulxp"
+path="res://.godot/imported/audiopapkin-fishing-reel-302355.mp3-54b49df7ac41363dd56bd1d2628a554d.mp3str"
+
+[deps]
+
+source_file="res://Sounds/Action sounds/audiopapkin-fishing-reel-302355.mp3"
+dest_files=["res://.godot/imported/audiopapkin-fishing-reel-302355.mp3-54b49df7ac41363dd56bd1d2628a554d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

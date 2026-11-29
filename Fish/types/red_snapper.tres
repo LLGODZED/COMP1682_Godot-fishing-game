@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://v1p6qa27mx7o" path="res://4 Icons/Saltwater Fish/RedSnapper.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+move_style = 6
+swim_speed = 26.0
+min_depth = 0.4
+max_depth = 0.8
+wave_height = 8.0
+wave_speed = 3.0
+item_name = "Red Snapper"
+icon = ExtResource("2_icon")
+description = "Bright red. Patrols a short way, stops, then turns back."

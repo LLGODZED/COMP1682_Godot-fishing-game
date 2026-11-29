@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3 uid="uid://btwlcingudhq5"]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://bk3vs80l3oc04" path="res://1 Fisherman/fish icon/sprites/bonefish.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+rare = true
+spawn_rate = 0.8
+move_style = 1
+swim_speed = 38.0
+min_depth = 0.05
+max_depth = 0.4
+item_name = "Bonefish"
+icon = ExtResource("2_icon")
+description = "Fast and shy. Darts in quick bursts through shallow water."

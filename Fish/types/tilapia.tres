@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://dgg666blq6yhr" path="res://4 Icons/Freshwater Fish/Tilapia.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+move_style = 8
+swim_speed = 18.0
+min_depth = 0.45
+max_depth = 0.85
+wave_height = 6.0
+wave_speed = 0.9
+item_name = "Tilapia"
+icon = ExtResource("2_icon")
+description = "A calm, round fish that glides slowly far one way, then far back."

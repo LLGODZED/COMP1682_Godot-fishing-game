@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Saltwater Fish/ButterflyFish.png" id="1_e7hwl"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_blj1j"]
+
+[resource]
+script = ExtResource("2_blj1j")
+spawn_rate = 0.3
+move_style = 17
+swim_speed = 26.0
+min_depth = 0.3
+max_depth = 0.8
+wave_height = 12.0
+wave_speed = 2.0
+item_name = "Butterfly Fish"
+icon = ExtResource("1_e7hwl")
+description = "Flat and yellow. Swims in loops like a figure 8."

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3 uid="uid://clk3b1q8gv8ak"]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://bhcxh4i20a734" path="res://1 Fisherman/fish icon/sprites/atlantic_salmon.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+rare = true
+spawn_rate = 0.9
+swim_speed = 55.0
+min_depth = 0.15
+max_depth = 0.6
+item_name = "Atlantic Salmon"
+icon = ExtResource("2_icon")
+description = "A strong red-and-silver swimmer that cruises fast in long straight runs."

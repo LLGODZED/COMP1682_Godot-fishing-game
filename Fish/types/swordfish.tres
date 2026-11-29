@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Saltwater Fish/Swordfish.png" id="1_q7ydw"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_8cxsq"]
+
+[resource]
+script = ExtResource("2_8cxsq")
+rare = true
+spawn_rate = 0.3
+move_style = 11
+swim_speed = 64.0
+min_depth = 0.3
+max_depth = 0.7
+item_name = "Swordfish"
+icon = ExtResource("1_q7ydw")
+description = "A long sword for a nose. Charges right across the sea at full speed."

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://damoyjrsicfx2"
+path="res://.godot/imported/freesound_community-spinning-reel-27903.mp3-562663904cb0e63829e69f8fa15b7035.mp3str"
+
+[deps]
+
+source_file="res://Sounds/Action sounds/freesound_community-spinning-reel-27903.mp3"
+dest_files=["res://.godot/imported/freesound_community-spinning-reel-27903.mp3-562663904cb0e63829e69f8fa15b7035.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

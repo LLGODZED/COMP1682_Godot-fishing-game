@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" path="res://4 Icons/Saltwater Fish/Seabass.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+spawn_rate = 0.8
+move_style = 8
+swim_speed = 18.0
+min_depth = 0.45
+max_depth = 0.85
+wave_height = 6.0
+wave_speed = 0.9
+item_name = "Seabass"
+icon = ExtResource("2_icon")
+description = "A big silver fish that glides slowly far one way, then far back."

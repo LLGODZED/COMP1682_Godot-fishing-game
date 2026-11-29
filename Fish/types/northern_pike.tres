@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3 uid="uid://lju0sx11ms47"]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://dncrlmyhglapt" path="res://1 Fisherman/fish icon/sprites/northern_pike.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+rare = true
+spawn_rate = 0.8
+move_style = 3
+swim_speed = 30.0
+min_depth = 0.3
+max_depth = 0.75
+item_name = "Northern Pike"
+icon = ExtResource("2_icon")
+description = "A hungry hunter. Waits without moving, then strikes."

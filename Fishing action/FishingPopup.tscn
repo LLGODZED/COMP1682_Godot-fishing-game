@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://bp7ujom2j5rs6"]
+
+[ext_resource type="Script" path="res://scripts/fishing_popup.gd" id="1_popup"]
+[ext_resource type="PackedScene" uid="uid://dnesfi2cx6ypa" path="res://Fishing action/Fishing action.tscn" id="2_game"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_frame"]
+bg_color = Color(0.0784314, 0.137255, 0.25098, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.784314, 0.592157, 0.352941, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 24.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
+
+[node name="FishingPopup" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_popup")
+
+[node name="Dim" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.45)
+
+[node name="Game" type="Node2D" parent="."]
+
+[node name="Frame" type="Panel" parent="Game"]
+offset_left = 80.0
+offset_top = -12.0
+offset_right = 186.0
+offset_bottom = 424.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_frame")
+
+[node name="FishingAction" parent="Game" instance=ExtResource("2_game")]
+
+[node name="TimeLabel" type="Label" parent="Game"]
+offset_left = 60.0
+offset_top = -48.0
+offset_right = 206.0
+offset_bottom = -16.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 24
+text = "10.0 s"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Hint" type="Label" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 300.0
+offset_top = 10.0
+offset_right = -150.0
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 18
+text = "A fish took the bait!
+Hold Space, Up or the mouse button to keep the green bar on the fish."
+horizontal_alignment = 1
+
+[node name="Notice" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -170.0
+offset_top = -95.0
+offset_right = 170.0
+offset_bottom = 95.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_frame")
+
+[node name="VBox" type="VBoxContainer" parent="Notice"]
+layout_mode = 2
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="Notice/VBox"]
+texture_filter = 1
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Notice/VBox"]
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 28
+text = "Fish caught!"
+horizontal_alignment = 1

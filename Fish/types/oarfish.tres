@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Saltwater Fish/Oarfish.png" id="1_36tfh"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_rn0i6"]
+
+[resource]
+script = ExtResource("2_rn0i6")
+rare = true
+spawn_rate = 0.3
+move_style = 10
+swim_speed = 10.0
+min_depth = 0.2
+wave_height = 10.0
+wave_speed = 0.8
+item_name = "Oarfish"
+icon = ExtResource("1_36tfh")
+description = "A very long ribbon of a fish. Rises and sinks slowly, almost upright."

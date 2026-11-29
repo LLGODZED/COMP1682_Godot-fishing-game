@@ -1,0 +1,27 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Items/itemdata.gd" id="1_item"]
+[ext_resource type="Script" path="res://Maps/map_config.gd" id="2_config"]
+[ext_resource type="AudioStream" uid="uid://xccroir3qqvu" path="res://Sounds/Music/allmedia2024-calm-lake-226295.mp3" id="2_music"]
+[ext_resource type="Resource" path="res://Fish/types/common_carp.tres" id="3_common_carp"]
+[ext_resource type="Resource" path="res://Fish/types/mackerel.tres" id="4_mackerel"]
+[ext_resource type="Resource" path="res://Fish/types/bream.tres" id="5_bream"]
+[ext_resource type="Resource" path="res://Fish/types/dace.tres" id="6_dace"]
+[ext_resource type="Resource" path="res://Fish/types/perch.tres" id="7_perch"]
+[ext_resource type="Resource" path="res://Fish/types/atlantic_salmon.tres" id="8_atlantic_salmon"]
+[ext_resource type="Resource" path="res://Fish/types/northern_pike.tres" id="9_northern_pike"]
+[ext_resource type="Resource" path="res://Fish/types/bonefish.tres" id="10_bonefish"]
+[ext_resource type="Resource" path="res://Fish/types/napoleon_fish.tres" id="11_napoleon_fish"]
+[ext_resource type="Resource" path="res://Fish/types/yellow_tang.tres" id="12_yellow_tang"]
+
+[resource]
+script = ExtResource("2_config")
+display_name = "Map 1 - Night"
+scene_path = "res://Maps/Map1.tscn"
+music = ExtResource("2_music")
+fish_types = Array[ExtResource("1_item")]([ExtResource("3_common_carp"), ExtResource("4_mackerel"), ExtResource("5_bream"), ExtResource("6_dace"), ExtResource("7_perch"), ExtResource("8_atlantic_salmon"), ExtResource("9_northern_pike"), ExtResource("10_bonefish"), ExtResource("11_napoleon_fish"), ExtResource("12_yellow_tang")])
+max_fish = 10
+obstacle_count = 6
+time_limit = 360.0
+catch_gain_per_tick = 5.0
+catch_loss_per_tick = 1.0

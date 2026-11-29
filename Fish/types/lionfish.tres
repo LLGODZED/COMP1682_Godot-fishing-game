@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Saltwater Fish/Lionfish.png" id="1_1orj2"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_7c5pl"]
+
+[resource]
+script = ExtResource("2_7c5pl")
+spawn_rate = 0.3
+move_style = 16
+swim_speed = 6.0
+min_depth = 0.4
+wave_height = 3.0
+wave_speed = 0.7
+item_name = "Lionfish"
+icon = ExtResource("1_1orj2")
+description = "Spiky striped fins. Hovers almost still."

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Saltwater Fish/Barracuda.png" id="1_gg83r"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_grewc"]
+
+[resource]
+script = ExtResource("2_grewc")
+spawn_rate = 0.3
+move_style = 19
+swim_speed = 70.0
+min_depth = 0.2
+max_depth = 0.7
+item_name = "Barracuda"
+icon = ExtResource("1_gg83r")
+description = "Waits without moving, then shoots off like an arrow."

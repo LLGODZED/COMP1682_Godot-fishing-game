@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Freshwater Fish/Koi.png" id="1_jv4cn"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_jcqt5"]
+
+[resource]
+script = ExtResource("2_jcqt5")
+rare = true
+spawn_rate = 0.3
+move_style = 21
+swim_speed = 16.0
+max_depth = 0.6
+wave_height = 6.0
+wave_speed = 1.0
+item_name = "Koi"
+icon = ExtResource("1_jv4cn")
+description = "Colourful and calm. Swims in slow curves."

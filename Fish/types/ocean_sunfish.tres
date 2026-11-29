@@ -1,0 +1,18 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Saltwater Fish/OceanSunfish.png" id="1_xeaab"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_njl7i"]
+
+[resource]
+script = ExtResource("2_njl7i")
+rare = true
+spawn_rate = 0.3
+move_style = 14
+swim_speed = 8.0
+min_depth = 0.0
+max_depth = 0.08
+wave_height = 4.0
+wave_speed = 0.6
+item_name = "Ocean Sunfish"
+icon = ExtResource("1_xeaab")
+description = "Huge, round and slow. Drifts near the surface."

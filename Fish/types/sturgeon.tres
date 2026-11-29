@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://4 Icons/Freshwater Fish/Sturgeon.png" id="1_e58lj"]
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="2_mapi8"]
+
+[resource]
+script = ExtResource("2_mapi8")
+rare = true
+spawn_rate = 0.3
+move_style = 24
+swim_speed = 12.0
+min_depth = 0.95
+max_depth = 1.0
+item_name = "Sturgeon"
+icon = ExtResource("1_e58lj")
+description = "Ancient and huge. Cruises slowly along the very bottom."

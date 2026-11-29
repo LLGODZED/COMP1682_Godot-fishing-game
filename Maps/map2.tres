@@ -1,0 +1,28 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Items/itemdata.gd" id="1_item"]
+[ext_resource type="Script" path="res://Maps/map_config.gd" id="2_config"]
+[ext_resource type="AudioStream" uid="uid://bvefmf3u23xbj" path="res://Sounds/Music/musicinmedia-chillwave-drops-loop-223409.mp3" id="2_music"]
+[ext_resource type="Resource" path="res://Fish/types/sardine.tres" id="3_sardine"]
+[ext_resource type="Resource" path="res://Fish/types/flounder.tres" id="4_flounder"]
+[ext_resource type="Resource" path="res://Fish/types/seabass.tres" id="5_seabass"]
+[ext_resource type="Resource" path="res://Fish/types/cod.tres" id="6_cod"]
+[ext_resource type="Resource" path="res://Fish/types/red_snapper.tres" id="7_red_snapper"]
+[ext_resource type="Resource" path="res://Fish/types/clownfish.tres" id="8_clownfish"]
+[ext_resource type="Resource" path="res://Fish/types/lionfish.tres" id="9_lionfish"]
+[ext_resource type="Resource" path="res://Fish/types/butterfly_fish.tres" id="10_butterfly_fish"]
+[ext_resource type="Resource" path="res://Fish/types/grouper.tres" id="11_grouper"]
+[ext_resource type="Resource" path="res://Fish/types/barracuda.tres" id="12_barracuda"]
+[ext_resource type="Resource" path="res://Fish/types/swordfish.tres" id="13_swordfish"]
+[ext_resource type="Resource" path="res://Fish/types/marlin.tres" id="14_marlin"]
+[ext_resource type="Resource" path="res://Fish/types/tuna.tres" id="15_tuna"]
+[ext_resource type="Resource" path="res://Fish/types/oarfish.tres" id="16_oarfish"]
+[ext_resource type="Resource" path="res://Fish/types/ocean_sunfish.tres" id="17_ocean_sunfish"]
+
+[resource]
+script = ExtResource("2_config")
+map_id = "map2"
+display_name = "Map 2 - Day"
+scene_path = "res://Maps/Map2.tscn"
+music = ExtResource("2_music")
+fish_types = Array[ExtResource("1_item")]([ExtResource("3_sardine"), ExtResource("4_flounder"), ExtResource("5_seabass"), ExtResource("6_cod"), ExtResource("7_red_snapper"), ExtResource("8_clownfish"), ExtResource("9_lionfish"), ExtResource("10_butterfly_fish"), ExtResource("11_grouper"), ExtResource("12_barracuda"), ExtResource("13_swordfish"), ExtResource("14_marlin"), ExtResource("15_tuna"), ExtResource("16_oarfish"), ExtResource("17_ocean_sunfish")])

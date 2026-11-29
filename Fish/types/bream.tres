@@ -1,0 +1,15 @@
+[gd_resource type="Resource" format=3 uid="uid://do6muamil2qfm"]
+
+[ext_resource type="Script" uid="uid://brpqnkd8pjoci" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" uid="uid://dp3axee4ey87l" path="res://1 Fisherman/fish icon/sprites/bream.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+spawn_rate = 1.2
+move_style = 4
+swim_speed = 16.0
+min_depth = 0.75
+max_depth = 0.95
+item_name = "Bream"
+icon = ExtResource("2_icon")
+description = "A deep-bodied fish that grazes slowly along the bottom."

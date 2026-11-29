@@ -1,0 +1,17 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://Fish/fish_data.gd" id="1_fish"]
+[ext_resource type="Texture2D" path="res://4 Icons/Freshwater Fish/Angelfish.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_fish")
+spawn_rate = 1.0
+move_style = 9
+swim_speed = 28.0
+min_depth = 0.1
+max_depth = 0.45
+wave_height = 3.0
+wave_speed = 9.0
+item_name = "Angelfish"
+icon = ExtResource("2_icon")
+description = "A tall, flat fish that flutters about in quick little hops."
